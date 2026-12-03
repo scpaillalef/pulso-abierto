@@ -2,6 +2,7 @@
 
 Aplicación web que consulta y muestra los precios en dólares (USD) de **Bitcoin, Ethereum y Solana** usando la API pública de [CoinGecko](https://www.coingecko.com/). Permite buscar por nombre o símbolo, ver el detalle de cada criptomoneda y marcar favoritas, que se conservan al recargar la página.
 
+**Repositorio:** https://github.com/scpaillalef/pulso-abierto  
 **Aplicación publicada:** https://REEMPLAZAR-CON-TU-URL.vercel.app
 
 ## Tecnologías principales
@@ -18,7 +19,7 @@ Aplicación web que consulta y muestra los precios en dólares (USD) de **Bitcoi
 
 ## Instalación
 ```bash
-git clone https://github.com/REEMPLAZAR-USUARIO/pulso-abierto.git
+git clone https://github.com/scpaillalef/pulso-abierto.git
 cd pulso-abierto
 npm install
 ```
