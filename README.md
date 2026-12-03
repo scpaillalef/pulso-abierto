@@ -3,7 +3,7 @@
 Aplicación web que consulta y muestra los precios en dólares (USD) de **Bitcoin, Ethereum y Solana** usando la API pública de [CoinGecko](https://www.coingecko.com/). Permite buscar por nombre o símbolo, ver el detalle de cada criptomoneda y marcar favoritas, que se conservan al recargar la página.
 
 **Repositorio:** https://github.com/scpaillalef/pulso-abierto  
-**Aplicación publicada:** https://REEMPLAZAR-CON-TU-URL.vercel.app
+**Aplicación publicada:** https://pulso-abierto-ivory.vercel.app
 
 ## Tecnologías principales
 - **React 19** + **TypeScript**, con **Vite** como herramienta de desarrollo y build.
@@ -70,5 +70,26 @@ Node 25 trae un `localStorage` experimental incompleto que reemplaza al de jsdom
 - **Pruebas ejecutadas:** `npm run test` → 4 archivos, 14 pruebas aprobadas. `npm run lint` sin errores.
 - **Build generado correctamente:** `npm run build` sin errores (carpeta `dist/`).
 - **Preview comprobado:** `npm run preview` → carga, consulta de precios, validación del formulario, navegación listado ↔ detalle, favoritos tras recargar, vista móvil y de escritorio, sin errores en la consola.
-- **Despliegue realizado:** REEMPLAZAR-CON-TU-URL (consulta a la API, detalle abierto y recargado directamente, favoritos, formulario y vista responsiva comprobados).
-- **Fecha de verificación:** REEMPLAZAR-FECHA.
+- **Despliegue realizado:** https://pulso-abierto-ivory.vercel.app (Vercel, rama `main`, preset Vite, build `npm run build`, salida `dist`). Se comprobaron: consulta a la API, navegación al detalle, recarga de `/criptomonedas/bitcoin` sin 404, favoritos tras recargar, formulario, vista móvil y consola sin errores.
+- **Fecha de verificación:** 3 de diciembre de 2026.
+
+### Evidencias
+Capturas guardadas en [`docs/evidencia`](docs/evidencia):
+
+| Etapa | Captura |
+|---|---|
+| Build y preview local | [02-build-preview](docs/evidencia/02-build-preview.png) |
+| Preview: validación del formulario | [03-preview-validacion](docs/evidencia/03-preview-validacion.png) |
+| Preview: consulta | [04a-preview-consulta](docs/evidencia/04a-preview-consulta.png) |
+| Preview: favorito en el detalle | [04b-preview-favorito-detalle](docs/evidencia/04b-preview-favorito-detalle.png) |
+| Git: archivos versionados (sin `node_modules`) | [08-git-status](docs/evidencia/08-git-status.png) |
+| Git: push a GitHub | [09-git-push](docs/evidencia/09-git-push.png) |
+| Vercel: repositorio y preset | [10-vercel-config](docs/evidencia/10-vercel-config.png) |
+| Vercel: build y directorio de salida | [11-vercel-build-settings](docs/evidencia/11-vercel-build-settings.png) |
+| Vercel: despliegue a producción | [12-vercel-deploy](docs/evidencia/12-vercel-deploy.png) |
+| Producción: inicio | [13-vercel-inicio](docs/evidencia/13-vercel-inicio.png) |
+| Producción: consulta a la API | [14-vercel-consulta](docs/evidencia/14-vercel-consulta.png) |
+| Producción: favorito en el detalle | [15-vercel-detalle-favorito](docs/evidencia/15-vercel-detalle-favorito.png) |
+| Producción: recarga de la ruta de detalle (sin 404) | [16-vercel-recarga-detalle](docs/evidencia/16-vercel-recarga-detalle.png) |
+| Producción: vista móvil | [17-vercel-movil](docs/evidencia/17-vercel-movil.png) |
+| Producción: consola sin errores | [18-vercel-consola](docs/evidencia/18-vercel-consola.png) |
