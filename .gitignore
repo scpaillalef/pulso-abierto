@@ -1,0 +1,25 @@
+# Dependencias
+node_modules/
+
+# Build de producción
+dist/
+dist-ssr/
+*.tsbuildinfo
+
+# Variables de entorno locales (no se comparten)
+.env
+.env.*
+!.env.example
+
+# Vercel
+.vercel/
+
+# Registros y archivos del sistema / editor
+npm-debug.log*
+*.log
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+coverage/
